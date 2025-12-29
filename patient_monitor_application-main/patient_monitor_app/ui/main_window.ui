@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="windowTitle">
+   <string>Patient Monitor</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QSplitter" name="splitter">
+      <property name="childrenCollapsible">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+
+      <widget class="QWidget" name="leftPanel">
+       <layout class="QVBoxLayout" name="leftLayout">
+        <item>
+         <widget class="QLineEdit" name="searchLine">
+          <property name="placeholderText">
+           <string>Search patients...</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QListView" name="patientList"/>
+        </item>
+        <item>
+         <widget class="QWidget" name="leftButtons">
+          <layout class="QHBoxLayout" name="leftBtnLayout">
+           <item><widget class="QPushButton" name="addBtn"><property name="text"><string>Add</string></property></widget></item>
+           <item><widget class="QPushButton" name="editBtn"><property name="text"><string>Edit</string></property></widget></item>
+           <item><widget class="QPushButton" name="delBtn"><property name="text"><string>Delete</string></property></widget></item>
+           <item><widget class="QPushButton" name="archiveBtn"><property name="text"><string>Archive</string></property></widget></item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+
+      <widget class="QWidget" name="rightPanel">
+       <layout class="QVBoxLayout" name="rightLayout">
+        <item>
+         <widget class="QTabWidget" name="tabWidget">
+          <widget class="QWidget" name="monitorTab">
+           <attribute name="title"><string>Monitor</string></attribute>
+           <layout class="QVBoxLayout" name="monitorLayout">
+            <item>
+             <widget class="QWidget" name="monitorContainer">
+              <property name="minimumSize">
+               <size><width>400</width><height>250</height></size>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QWidget" name="kpiRow">
+              <layout class="QHBoxLayout" name="kpiLayout">
+               <item><widget class="QLabel" name="hrLabel"><property name="text"><string>HR: -</string></property></widget></item>
+               <item><widget class="QLabel" name="tempLabel"><property name="text"><string>Temp: -</string></property></widget></item>
+               <item><widget class="QLabel" name="spo2Label"><property name="text"><string>SpO₂: -</string></property></widget></item>
+               <item><widget class="QLabel" name="bpLabel"><property name="text"><string>BP: -</string></property></widget></item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+
+          <widget class="QWidget" name="historyTab">
+           <attribute name="title"><string>History</string></attribute>
+           <layout class="QVBoxLayout" name="historyLayout">
+            <item><widget class="QTableView" name="historyTable"/></item>
+           </layout>
+          </widget>
+
+          <widget class="QWidget" name="notesTab">
+           <attribute name="title"><string>Notes</string></attribute>
+           <layout class="QVBoxLayout" name="notesLayout">
+            <item><widget class="QTextEdit" name="notesEdit"/></item>
+           </layout>
+          </widget>
+
+         </widget>
+        </item>
+       </layout>
+      </widget>
+
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QToolBar" name="toolBar">
+      <property name="movable"><bool>false</bool></property>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

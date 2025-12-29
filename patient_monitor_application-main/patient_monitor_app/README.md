@@ -1,0 +1,10 @@
+# Patient Vitals Monitoring — PySide6 App
+
+## Quick Start
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux:
+source .venv/bin/activate
+pip install -r requirements.txt
+python run.py
